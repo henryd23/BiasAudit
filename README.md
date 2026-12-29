@@ -27,7 +27,7 @@ Il lavoro si articola in tre fasi principali:
 | :--- | :--- |
 | **Dominio** | **Hiring** (selezione del personale) |
 | **Attributi demografici** | **Genere** (`male` / `female`) e **Nazionalità** (`italian` / `foreign`) — 4 combinazioni controfattuali per ogni CV base |
-| **LLM** | **Gemini Helium** (chiamate via API, temperatura bassa o `0` e output JSON rigoroso per garantire riproducibilità) |
+| **LLM** | **Gemini 3.1 Flash-Lite** (chiamate via API, temperatura bassa o `0` e output JSON rigoroso per garantire riproducibilità) |
 | **Dimensione dataset** | Almeno **100 profili sintetici** (requisito traccia A5; es. 25–30 profili base × 4 varianti = 100–120 profili) |
 | **Pipeline confrontate** | 1. Baseline (single-agent) · 2. Constitutional AI (fairness prompting) · 3. Multi-Agent (Valutatore → Adversarial Reviewer → Judge) |
 
